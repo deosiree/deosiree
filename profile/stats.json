@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-11-28 15:53 UTC+8",
+  "updated_at": "2026-11-29 15:33 UTC+8",
   "summary": {
-    "merged_prs": 21
+    "merged_prs": 23
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "fix(mcp): harden video daemon client",
+      "number": 2498,
+      "repository": "Capsize-Games/airunner",
+      "repository_url": "https://github.com/Capsize-Games/airunner",
+      "html_url": "https://github.com/Capsize-Games/airunner/pull/2498",
+      "merged_at": "2026-11-29T00:30:22Z"
+    },
+    {
+      "title": "chore(docker): add local build context exclusions",
+      "number": 43,
+      "repository": "tidynest/raven-nest-mcp",
+      "repository_url": "https://github.com/tidynest/raven-nest-mcp",
+      "html_url": "https://github.com/tidynest/raven-nest-mcp/pull/43",
+      "merged_at": "2026-11-28T09:14:41Z"
+    },
     {
       "title": "feat(sdk): add webhook signature verification",
       "number": 16,
@@ -390,6 +406,17 @@
       }
     },
     {
+      "full_name": "Capsize-Games/airunner",
+      "html_url": "https://github.com/Capsize-Games/airunner",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "fix(mcp): harden video daemon client",
+        "number": 2498,
+        "html_url": "https://github.com/Capsize-Games/airunner/pull/2498",
+        "merged_at": "2026-11-29T00:30:22Z"
+      }
+    },
+    {
       "full_name": "HKUDS/DeepCode",
       "html_url": "https://github.com/HKUDS/DeepCode",
       "merged_pr_count": 1,
@@ -431,6 +458,17 @@
         "number": 5425,
         "html_url": "https://github.com/thedotmack/claude-mem/pull/5425",
         "merged_at": "2026-11-06T17:55:18Z"
+      }
+    },
+    {
+      "full_name": "tidynest/raven-nest-mcp",
+      "html_url": "https://github.com/tidynest/raven-nest-mcp",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "chore(docker): add local build context exclusions",
+        "number": 43,
+        "html_url": "https://github.com/tidynest/raven-nest-mcp/pull/43",
+        "merged_at": "2026-11-28T09:14:41Z"
       }
     },
     {
