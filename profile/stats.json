@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-11-30 16:30 UTC+8",
+  "updated_at": "2026-12-02 00:10 UTC+8",
   "summary": {
-    "merged_prs": 24
+    "merged_prs": 25
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "Point value verbs to the audit writer-lock detail",
+      "number": 901,
+      "repository": "Soneso/stellar-agent-wallet",
+      "repository_url": "https://github.com/Soneso/stellar-agent-wallet",
+      "html_url": "https://github.com/Soneso/stellar-agent-wallet/pull/901",
+      "merged_at": "2026-11-30T12:28:40Z"
+    },
     {
       "title": "Add an init command for the memory store",
       "number": 62,
@@ -455,6 +463,17 @@
         "number": 15,
         "html_url": "https://github.com/munendra07-tech/agent-crashtest/pull/15",
         "merged_at": "2026-11-24T22:17:26Z"
+      }
+    },
+    {
+      "full_name": "Soneso/stellar-agent-wallet",
+      "html_url": "https://github.com/Soneso/stellar-agent-wallet",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "Point value verbs to the audit writer-lock detail",
+        "number": 901,
+        "html_url": "https://github.com/Soneso/stellar-agent-wallet/pull/901",
+        "merged_at": "2026-11-30T12:28:40Z"
       }
     },
     {
