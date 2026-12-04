@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-03 05:38 UTC+8",
+  "updated_at": "2026-12-04 09:08 UTC+8",
   "summary": {
-    "merged_prs": 25
+    "merged_prs": 27
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "fix: avoid materializing trace IDs during flow deletion",
+      "number": 16440,
+      "repository": "langflow-ai/langflow",
+      "repository_url": "https://github.com/langflow-ai/langflow",
+      "html_url": "https://github.com/langflow-ai/langflow/pull/16440",
+      "merged_at": "2026-12-03T18:15:30Z"
+    },
+    {
+      "title": "fix(web): render numbered report steps as lists",
+      "number": 545,
+      "repository": "shuxiachai/academic-commercialization-agent",
+      "repository_url": "https://github.com/shuxiachai/academic-commercialization-agent",
+      "html_url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/545",
+      "merged_at": "2026-12-03T04:05:24Z"
+    },
     {
       "title": "Point value verbs to the audit writer-lock detail",
       "number": 901,
@@ -455,6 +471,17 @@
       }
     },
     {
+      "full_name": "langflow-ai/langflow",
+      "html_url": "https://github.com/langflow-ai/langflow",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "fix: avoid materializing trace IDs during flow deletion",
+        "number": 16440,
+        "html_url": "https://github.com/langflow-ai/langflow/pull/16440",
+        "merged_at": "2026-12-03T18:15:30Z"
+      }
+    },
+    {
       "full_name": "munendra07-tech/agent-crashtest",
       "html_url": "https://github.com/munendra07-tech/agent-crashtest",
       "merged_pr_count": 1,
@@ -463,6 +490,17 @@
         "number": 15,
         "html_url": "https://github.com/munendra07-tech/agent-crashtest/pull/15",
         "merged_at": "2026-11-24T22:17:26Z"
+      }
+    },
+    {
+      "full_name": "shuxiachai/academic-commercialization-agent",
+      "html_url": "https://github.com/shuxiachai/academic-commercialization-agent",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "fix(web): render numbered report steps as lists",
+        "number": 545,
+        "html_url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/545",
+        "merged_at": "2026-12-03T04:05:24Z"
       }
     },
     {
