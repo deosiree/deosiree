@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:08 UTC+8",
+  "updated_at": "2026-12-05 15:53 UTC+8",
   "summary": {
     "merged_prs": 27
   },
@@ -230,7 +230,52 @@
       "description": "",
       "language": "Vue",
       "stars": 2,
-      "updated_at": "2026-10-28T02:53:31Z"
+      "updated_at": "2026-12-04T09:14:52Z"
+    },
+    {
+      "name": "ai-website-cloner-template",
+      "full_name": "deosiree/ai-website-cloner-template",
+      "html_url": "https://github.com/deosiree/ai-website-cloner-template",
+      "description": "Clone any website with one command using AI coding agents",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:29Z"
+    },
+    {
+      "name": "apex",
+      "full_name": "deosiree/apex",
+      "html_url": "https://github.com/deosiree/apex",
+      "description": "云平台-微服务",
+      "language": "Vue",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:33Z"
+    },
+    {
+      "name": "awesome-text-summarization",
+      "full_name": "deosiree/awesome-text-summarization",
+      "html_url": "https://github.com/deosiree/awesome-text-summarization",
+      "description": "A curated list of resources dedicated to text summarization",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:34Z"
+    },
+    {
+      "name": "awesome_Chinese_medical_NLP",
+      "full_name": "deosiree/awesome_Chinese_medical_NLP",
+      "html_url": "https://github.com/deosiree/awesome_Chinese_medical_NLP",
+      "description": "中文医学NLP公开资源整理：术语集/语料库/词向量/预训练模型/知识图谱/命名实体识别/QA/信息抽取/模型/论文/etc",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:35Z"
+    },
+    {
+      "name": "codex-chatgpt-web",
+      "full_name": "deosiree/codex-chatgpt-web",
+      "html_url": "https://github.com/deosiree/codex-chatgpt-web",
+      "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:45Z"
     },
     {
       "name": "copilot-custom-prompts",
@@ -239,7 +284,7 @@
       "description": "",
       "language": "",
       "stars": 1,
-      "updated_at": "2026-10-28T02:56:03Z"
+      "updated_at": "2026-12-04T09:14:47Z"
     },
     {
       "name": "copilot-custom-prompts-skills",
@@ -248,7 +293,16 @@
       "description": "obsidian的copilot的prompt",
       "language": "",
       "stars": 1,
-      "updated_at": "2026-10-28T02:55:59Z"
+      "updated_at": "2026-12-04T09:14:47Z"
+    },
+    {
+      "name": "craft-agents-oss",
+      "full_name": "deosiree/craft-agents-oss",
+      "html_url": "https://github.com/deosiree/craft-agents-oss",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:50Z"
     },
     {
       "name": "daily-report-generator",
@@ -257,7 +311,25 @@
       "description": "",
       "language": "JavaScript",
       "stars": 1,
-      "updated_at": "2026-11-26T10:30:33Z"
+      "updated_at": "2026-12-04T09:14:52Z"
+    },
+    {
+      "name": "darwin-skill",
+      "full_name": "deosiree/darwin-skill",
+      "html_url": "https://github.com/deosiree/darwin-skill",
+      "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
+      "language": "HTML",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:53Z"
+    },
+    {
+      "name": "deepseek-harness",
+      "full_name": "deosiree/deepseek-harness",
+      "html_url": "https://github.com/deosiree/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:55Z"
     },
     {
       "name": "deosiree.github.io",
@@ -266,7 +338,7 @@
       "description": "我的个人博客",
       "language": "HTML",
       "stars": 1,
-      "updated_at": "2026-10-28T02:56:54Z"
+      "updated_at": "2026-12-04T09:14:56Z"
     },
     {
       "name": "deosiree.github.io.2.x",
@@ -275,7 +347,16 @@
       "description": "",
       "language": "HTML",
       "stars": 1,
-      "updated_at": "2026-10-28T02:56:45Z"
+      "updated_at": "2026-12-04T09:14:57Z"
+    },
+    {
+      "name": "dev-tester",
+      "full_name": "deosiree/dev-tester",
+      "html_url": "https://github.com/deosiree/dev-tester",
+      "description": "测试开发面试资源、复习资料汇总",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:14:59Z"
     },
     {
       "name": "fe-learn-code",
@@ -284,7 +365,34 @@
       "description": "来自https://github.com/Bigerfe/fe-learn-code/",
       "language": "",
       "stars": 1,
-      "updated_at": "2026-10-28T02:58:04Z"
+      "updated_at": "2026-12-04T09:15:00Z"
+    },
+    {
+      "name": "frontend-slides",
+      "full_name": "deosiree/frontend-slides",
+      "html_url": "https://github.com/deosiree/frontend-slides",
+      "description": "Create beautiful slides on the web using Claude's frontend skills",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:01Z"
+    },
+    {
+      "name": "GLUE-baselines",
+      "full_name": "deosiree/GLUE-baselines",
+      "html_url": "https://github.com/deosiree/GLUE-baselines",
+      "description": "[DEPRECATED] Repo for exploring multi-task learning approaches to learning sentence representations",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:05Z"
+    },
+    {
+      "name": "hermes-config",
+      "full_name": "deosiree/hermes-config",
+      "html_url": "https://github.com/deosiree/hermes-config",
+      "description": "Hermes Agent配置与Skills",
+      "language": "Python",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:14Z"
     },
     {
       "name": "newAPIshare",
@@ -293,7 +401,7 @@
       "description": "",
       "language": "Python",
       "stars": 1,
-      "updated_at": "2026-10-28T02:55:16Z"
+      "updated_at": "2026-12-04T09:15:23Z"
     },
     {
       "name": "ng15_study",
@@ -302,7 +410,43 @@
       "description": "Angular15框架的学习",
       "language": "",
       "stars": 1,
-      "updated_at": "2026-10-28T02:58:15Z"
+      "updated_at": "2026-12-04T09:15:25Z"
+    },
+    {
+      "name": "nlp_paper_study",
+      "full_name": "deosiree/nlp_paper_study",
+      "html_url": "https://github.com/deosiree/nlp_paper_study",
+      "description": "该仓库主要记录 NLP 算法工程师相关的顶会论文研读笔记",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:25Z"
+    },
+    {
+      "name": "obsidian-knowledge-brain",
+      "full_name": "deosiree/obsidian-knowledge-brain",
+      "html_url": "https://github.com/deosiree/obsidian-knowledge-brain",
+      "description": "AI 共享知识大脑 — Obsidian Vault + Python 扫描脚本，自动提取跨项目规则、生成周报、双通道审批。Bilingual (中英双语). Zero database, zero API, just Markdown.",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:26Z"
+    },
+    {
+      "name": "pi-web",
+      "full_name": "deosiree/pi-web",
+      "html_url": "https://github.com/deosiree/pi-web",
+      "description": "",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:38Z"
+    },
+    {
+      "name": "remotion",
+      "full_name": "deosiree/remotion",
+      "html_url": "https://github.com/deosiree/remotion",
+      "description": "🎥      Make videos programmatically with React",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:45Z"
     },
     {
       "name": "requirements-pool",
@@ -311,16 +455,25 @@
       "description": "需求缓冲池管理系统",
       "language": "JavaScript",
       "stars": 1,
-      "updated_at": "2026-10-28T02:58:41Z"
+      "updated_at": "2026-12-04T09:15:46Z"
     },
     {
-      "name": "tinycode",
-      "full_name": "deosiree/tinycode",
-      "html_url": "https://github.com/deosiree/tinycode",
-      "description": "A minimal but complete Coding Agent Harness — learn how coding agents work by reading one. Built on Pi.",
-      "language": "TypeScript",
+      "name": "SuperBigData",
+      "full_name": "deosiree/SuperBigData",
+      "html_url": "https://github.com/deosiree/SuperBigData",
+      "description": "大数据全栈学习【生态组件，技术栈，数据流，数据仓库，数据库，指标体系，血缘关系，元数据管理，数据质量，DataWorks，Hadoop，Spark，Flink，面试，笔记文档，实战练习，公共脚本，常用Shell脚本，Java，Scala，离线，实时，采集，计算，存储，可视化】",
+      "language": "",
       "stars": 1,
-      "updated_at": "2026-11-25T02:14:36Z"
+      "updated_at": "2026-12-04T09:15:55Z"
+    },
+    {
+      "name": "transformers",
+      "full_name": "deosiree/transformers",
+      "html_url": "https://github.com/deosiree/transformers",
+      "description": "🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow, and JAX.",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:15:58Z"
     },
     {
       "name": "translationtool",
@@ -329,7 +482,97 @@
       "description": "词条翻译工具",
       "language": "Vue",
       "stars": 1,
-      "updated_at": "2026-10-28T02:53:05Z"
+      "updated_at": "2026-12-04T09:16:01Z"
+    },
+    {
+      "name": "vibe-coding-cn",
+      "full_name": "deosiree/vibe-coding-cn",
+      "html_url": "https://github.com/deosiree/vibe-coding-cn",
+      "description": "",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:16:02Z"
+    },
+    {
+      "name": "yuns-desktop-pet",
+      "full_name": "deosiree/yuns-desktop-pet",
+      "html_url": "https://github.com/deosiree/yuns-desktop-pet",
+      "description": "🐕 AI桌面宠物助手 - 多模型对话 + MCP工具调用 + 视觉分析 | Electron",
+      "language": "",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:16:03Z"
+    },
+    {
+      "name": "academic-commercialization-agent",
+      "full_name": "deosiree/academic-commercialization-agent",
+      "html_url": "https://github.com/deosiree/academic-commercialization-agent",
+      "description": "AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:22Z"
+    },
+    {
+      "name": "agency-agents",
+      "full_name": "deosiree/agency-agents",
+      "html_url": "https://github.com/deosiree/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:23Z"
+    },
+    {
+      "name": "agent-browser",
+      "full_name": "deosiree/agent-browser",
+      "html_url": "https://github.com/deosiree/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:24Z"
+    },
+    {
+      "name": "agent-crashtest",
+      "full_name": "deosiree/agent-crashtest",
+      "html_url": "https://github.com/deosiree/agent-crashtest",
+      "description": "Crash-test your AI agent's MCP tool calls: after a lost response, did the refund happen once, twice, or not at all? A local fake refund tool, a sink as ground truth, PASS/FAIL in CI.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:24Z"
+    },
+    {
+      "name": "agent-memory-mini",
+      "full_name": "deosiree/agent-memory-mini",
+      "html_url": "https://github.com/deosiree/agent-memory-mini",
+      "description": "Tiny file-based session memory for coding agents: remember, recall, list, summarise. No server, no API key, no GPU.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:26Z"
+    },
+    {
+      "name": "Agent-Reach",
+      "full_name": "deosiree/Agent-Reach",
+      "html_url": "https://github.com/deosiree/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:27Z"
+    },
+    {
+      "name": "ai-agent-book",
+      "full_name": "deosiree/ai-agent-book",
+      "html_url": "https://github.com/deosiree/ai-agent-book",
+      "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:28Z"
+    },
+    {
+      "name": "airunner",
+      "full_name": "deosiree/airunner",
+      "html_url": "https://github.com/deosiree/airunner",
+      "description": "Offline inference engine for art, real-time voice conversations, LLM powered chatbots and automated workflows",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:30Z"
     },
     {
       "name": "angular-test",
@@ -338,7 +581,232 @@
       "description": "Created with StackBlitz ⚡️",
       "language": "TypeScript",
       "stars": 0,
-      "updated_at": "2023-05-30T02:55:33Z"
+      "updated_at": "2026-12-04T09:14:31Z"
+    },
+    {
+      "name": "awesome-agentic-ai-zh",
+      "full_name": "deosiree/awesome-agentic-ai-zh",
+      "html_url": "https://github.com/deosiree/awesome-agentic-ai-zh",
+      "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:34Z"
+    },
+    {
+      "name": "browser-harness",
+      "full_name": "deosiree/browser-harness",
+      "html_url": "https://github.com/deosiree/browser-harness",
+      "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:36Z"
+    },
+    {
+      "name": "browser-use",
+      "full_name": "deosiree/browser-use",
+      "html_url": "https://github.com/deosiree/browser-use",
+      "description": "Browser Use: open source browser agent infrastructure",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:37Z"
+    },
+    {
+      "name": "career-ops",
+      "full_name": "deosiree/career-ops",
+      "html_url": "https://github.com/deosiree/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:38Z"
+    },
+    {
+      "name": "claude-mem",
+      "full_name": "deosiree/claude-mem",
+      "html_url": "https://github.com/deosiree/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:40Z"
+    },
+    {
+      "name": "claude-seo",
+      "full_name": "deosiree/claude-seo",
+      "html_url": "https://github.com/deosiree/claude-seo",
+      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:41Z"
+    },
+    {
+      "name": "cloud-mail",
+      "full_name": "deosiree/cloud-mail",
+      "html_url": "https://github.com/deosiree/cloud-mail",
+      "description": "An all-in-one email service platform powered by Cloudflare  | 基于 Cloudflare 的一站式邮箱服务平台  | Cloudflare Email 邮箱 Mail",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:42Z"
+    },
+    {
+      "name": "Codewhale",
+      "full_name": "deosiree/Codewhale",
+      "html_url": "https://github.com/deosiree/Codewhale",
+      "description": "Coding agent for DeepSeek models that runs in your terminal",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:43Z"
+    },
+    {
+      "name": "codex-with-chatgpt",
+      "full_name": "deosiree/codex-with-chatgpt",
+      "html_url": "https://github.com/deosiree/codex-with-chatgpt",
+      "description": "ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:45Z"
+    },
+    {
+      "name": "CowAgent",
+      "full_name": "deosiree/CowAgent",
+      "html_url": "https://github.com/deosiree/CowAgent",
+      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:49Z"
+    },
+    {
+      "name": "cua",
+      "full_name": "deosiree/cua",
+      "html_url": "https://github.com/deosiree/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:51Z"
+    },
+    {
+      "name": "DeepCode",
+      "full_name": "deosiree/DeepCode",
+      "html_url": "https://github.com/deosiree/DeepCode",
+      "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:14:55Z"
+    },
+    {
+      "name": "firecrawl",
+      "full_name": "deosiree/firecrawl",
+      "html_url": "https://github.com/deosiree/firecrawl",
+      "description": "Supercharge your AI agents with data from the web and beyond. Building the library for superintelligence. 🔥",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:00Z"
+    },
+    {
+      "name": "funNLP",
+      "full_name": "deosiree/funNLP",
+      "html_url": "https://github.com/deosiree/funNLP",
+      "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:02Z"
+    },
+    {
+      "name": "GenericAgent",
+      "full_name": "deosiree/GenericAgent",
+      "html_url": "https://github.com/deosiree/GenericAgent",
+      "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:04Z"
+    },
+    {
+      "name": "griptape",
+      "full_name": "deosiree/griptape",
+      "html_url": "https://github.com/deosiree/griptape",
+      "description": "Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory. ",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:07Z"
+    },
+    {
+      "name": "headroom",
+      "full_name": "deosiree/headroom",
+      "html_url": "https://github.com/deosiree/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:11Z"
+    },
+    {
+      "name": "hello-agents",
+      "full_name": "deosiree/hello-agents",
+      "html_url": "https://github.com/deosiree/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:12Z"
+    },
+    {
+      "name": "hermes-agent",
+      "full_name": "deosiree/hermes-agent",
+      "html_url": "https://github.com/deosiree/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:12Z"
+    },
+    {
+      "name": "jcode",
+      "full_name": "deosiree/jcode",
+      "html_url": "https://github.com/deosiree/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:15Z"
+    },
+    {
+      "name": "kwcode",
+      "full_name": "deosiree/kwcode",
+      "html_url": "https://github.com/deosiree/kwcode",
+      "description": "一个能持续增强本地开源模型的cli，专门为本地部署模型优化的coding窗口。",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:16Z"
+    },
+    {
+      "name": "langflow",
+      "full_name": "deosiree/langflow",
+      "html_url": "https://github.com/deosiree/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:16Z"
+    },
+    {
+      "name": "langgraph",
+      "full_name": "deosiree/langgraph",
+      "html_url": "https://github.com/deosiree/langgraph",
+      "description": "Build resilient language agents as graphs.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:18Z"
+    },
+    {
+      "name": "learn-harness-engineering",
+      "full_name": "deosiree/learn-harness-engineering",
+      "html_url": "https://github.com/deosiree/learn-harness-engineering",
+      "description": "Harness engineering beginner tutorial, from 0 to 1",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:20Z"
+    },
+    {
+      "name": "mailgate",
+      "full_name": "deosiree/mailgate",
+      "html_url": "https://github.com/deosiree/mailgate",
+      "description": "Self-hosted, receive-only OTP and magic-link inbox on Cloudflare Workers + D1 with a zero-dependency Playwright SDK, CLI, and MCP server for Claude Code",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:20Z"
     },
     {
       "name": "my-ai-agents",
@@ -347,7 +815,7 @@
       "description": "",
       "language": "Python",
       "stars": 0,
-      "updated_at": "2026-05-03T14:27:51Z"
+      "updated_at": "2026-12-04T09:15:22Z"
     },
     {
       "name": "my-rag-study",
@@ -356,7 +824,223 @@
       "description": "",
       "language": "Python",
       "stars": 0,
-      "updated_at": "2026-05-06T06:33:09Z"
+      "updated_at": "2026-12-04T09:15:22Z"
+    },
+    {
+      "name": "obsidian-skills",
+      "full_name": "deosiree/obsidian-skills",
+      "html_url": "https://github.com/deosiree/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:27Z"
+    },
+    {
+      "name": "OfficeCLI",
+      "full_name": "deosiree/OfficeCLI",
+      "html_url": "https://github.com/deosiree/OfficeCLI",
+      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:29Z"
+    },
+    {
+      "name": "Open-AutoGLM",
+      "full_name": "deosiree/Open-AutoGLM",
+      "html_url": "https://github.com/deosiree/Open-AutoGLM",
+      "description": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:30Z"
+    },
+    {
+      "name": "open-design",
+      "full_name": "deosiree/open-design",
+      "html_url": "https://github.com/deosiree/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:31Z"
+    },
+    {
+      "name": "open-webui",
+      "full_name": "deosiree/open-webui",
+      "html_url": "https://github.com/deosiree/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:31Z"
+    },
+    {
+      "name": "OpenArk-",
+      "full_name": "deosiree/OpenArk-",
+      "html_url": "https://github.com/deosiree/OpenArk-",
+      "description": "The Next Generation of Anti-Rookit(ARK) tool for Windows.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:32Z"
+    },
+    {
+      "name": "OpenCLI",
+      "full_name": "deosiree/OpenCLI",
+      "html_url": "https://github.com/deosiree/OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:34Z"
+    },
+    {
+      "name": "OpenViking",
+      "full_name": "deosiree/OpenViking",
+      "html_url": "https://github.com/deosiree/OpenViking",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:35Z"
+    },
+    {
+      "name": "paperclip",
+      "full_name": "deosiree/paperclip",
+      "html_url": "https://github.com/deosiree/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:36Z"
+    },
+    {
+      "name": "Perfect-Rules",
+      "full_name": "deosiree/Perfect-Rules",
+      "html_url": "https://github.com/deosiree/Perfect-Rules",
+      "description": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:37Z"
+    },
+    {
+      "name": "PocketFlow",
+      "full_name": "deosiree/PocketFlow",
+      "html_url": "https://github.com/deosiree/PocketFlow",
+      "description": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:39Z"
+    },
+    {
+      "name": "ponytail",
+      "full_name": "deosiree/ponytail",
+      "html_url": "https://github.com/deosiree/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:40Z"
+    },
+    {
+      "name": "portal-ai-plugins",
+      "full_name": "deosiree/portal-ai-plugins",
+      "html_url": "https://github.com/deosiree/portal-ai-plugins",
+      "description": "",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:42Z"
+    },
+    {
+      "name": "pretext",
+      "full_name": "deosiree/pretext",
+      "html_url": "https://github.com/deosiree/pretext",
+      "description": "Fast, accurate & comprehensive text measurement & layout",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:42Z"
+    },
+    {
+      "name": "QwenPaw",
+      "full_name": "deosiree/QwenPaw",
+      "html_url": "https://github.com/deosiree/QwenPaw",
+      "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:43Z"
+    },
+    {
+      "name": "raven-nest-mcp",
+      "full_name": "deosiree/raven-nest-mcp",
+      "html_url": "https://github.com/deosiree/raven-nest-mcp",
+      "description": "MCP server for AI-driven penetration testing. Wraps 22 security tools (nmap, nuclei, sqlmap, Metasploit…) as 46 safety-hardened MCP tools for Claude and LLM agents. Written in Rust.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:44Z"
+    },
+    {
+      "name": "ruoyi-ai",
+      "full_name": "deosiree/ruoyi-ai",
+      "html_url": "https://github.com/deosiree/ruoyi-ai",
+      "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:48Z"
+    },
+    {
+      "name": "scientific-agent-skills",
+      "full_name": "deosiree/scientific-agent-skills",
+      "html_url": "https://github.com/deosiree/scientific-agent-skills",
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:48Z"
+    },
+    {
+      "name": "siyuan",
+      "full_name": "deosiree/siyuan",
+      "html_url": "https://github.com/deosiree/siyuan",
+      "description": "A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:50Z"
+    },
+    {
+      "name": "SkillClaw",
+      "full_name": "deosiree/SkillClaw",
+      "html_url": "https://github.com/deosiree/SkillClaw",
+      "description": "Let Skills Evolve Collectively with Agentic Evolver ",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:52Z"
+    },
+    {
+      "name": "skills",
+      "full_name": "deosiree/skills",
+      "html_url": "https://github.com/deosiree/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:53Z"
+    },
+    {
+      "name": "stellar-agent-wallet",
+      "full_name": "deosiree/stellar-agent-wallet",
+      "html_url": "https://github.com/deosiree/stellar-agent-wallet",
+      "description": "A Stellar wallet for AI agents, built by AI agents. Public alpha.",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:54Z"
+    },
+    {
+      "name": "tensorflow-windows-wheel",
+      "full_name": "deosiree/tensorflow-windows-wheel",
+      "html_url": "https://github.com/deosiree/tensorflow-windows-wheel",
+      "description": "Tensorflow prebuilt binary for Windows",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:57Z"
+    },
+    {
+      "name": "TradingAgents",
+      "full_name": "deosiree/TradingAgents",
+      "html_url": "https://github.com/deosiree/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-04T09:15:57Z"
     }
   ],
   "external_contributions": [
