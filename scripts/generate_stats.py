@@ -77,6 +77,48 @@ def load_repositories() -> list[dict]:
         page += 1
 
 
+def load_repositories_with_latest_commit_by_profile(
+    repositories: list[dict],
+) -> list[dict]:
+    """Keep public, non-fork repositories whose default-branch HEAD is authored by the profile.
+
+    @param repositories: Public repository records returned by GitHub.
+    @returns: Repositories whose latest default-branch commit author is LOGIN.
+    """
+    profile_repositories = []
+    for repository in repositories:
+        if (
+            repository.get("private")
+            or repository.get("fork")
+            or (repository.get("name") or "").casefold() == LOGIN.casefold()
+        ):
+            continue
+
+        full_name = repository.get("full_name")
+        default_branch = repository.get("default_branch")
+        if not isinstance(full_name, str) or not full_name:
+            raise RuntimeError("Repository response is missing its full name")
+        if not isinstance(default_branch, str) or not default_branch:
+            continue
+
+        query = urlencode({"sha": default_branch, "per_page": 1})
+        commits = request_json(f"/repos/{full_name}/commits?{query}")
+        if not isinstance(commits, list):
+            raise RuntimeError(f"Unexpected commit response for {full_name}")
+        if not commits:
+            continue
+
+        author = commits[0].get("author")
+        author_login = author.get("login") if isinstance(author, dict) else None
+        if (
+            isinstance(author_login, str)
+            and author_login.casefold() == LOGIN.casefold()
+        ):
+            profile_repositories.append(repository)
+
+    return profile_repositories
+
+
 def load_merged_pull_requests(repositories: list[dict]) -> tuple[list[dict], int]:
     """Load public merged pull requests authored by the profile account.
 
@@ -405,14 +447,18 @@ def main() -> None:
     """
     repositories = load_repositories()
     pull_requests, total_pr_count = load_merged_pull_requests(repositories)
-    stats = summarize(repositories, pull_requests, total_pr_count)
+    project_repositories = load_repositories_with_latest_commit_by_profile(
+        repositories
+    )
+    stats = summarize(project_repositories, pull_requests, total_pr_count)
     write_stats(stats)
     write_overview_svg(stats)
     update_readme(stats)
     print(
         "Updated profile stats: "
         f"{total_pr_count} merged PRs, "
-        f"{len(stats['owned_repositories'])} projects, "
+        f"{len(stats['owned_repositories'])} projects with latest commits by "
+        f"{LOGIN}, "
         f"{len(stats['external_contributions'])} external repositories"
     )
 
