@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://deosiree.github.io/deosiree/">
-    <img src="https://deosiree.github.io/deosiree/overview.svg" width="100%" alt="惠岩 · @deosiree，Coding Agent Builder，专注 Agent Harness、安全与记忆系统。点击打开交互统计页。">
+    <img src="https://raw.githubusercontent.com/deosiree/deosiree/main/profile/overview.svg" width="100%" alt="惠岩 · @deosiree，Coding Agent Builder，专注 Agent Harness、安全与记忆系统。点击打开交互统计页。">
   </a>
 </p>
 
