@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-10 22:32 UTC+8",
+  "updated_at": "2026-12-11 23:13 UTC+8",
   "summary": {
-    "merged_prs": 27
+    "merged_prs": 28
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "fix(sitemap): stop reading response body after errors",
+      "number": 494,
+      "repository": "spider-rs/spider",
+      "repository_url": "https://github.com/spider-rs/spider",
+      "html_url": "https://github.com/spider-rs/spider/pull/494",
+      "merged_at": "2026-12-11T11:10:26Z"
+    },
     {
       "title": "fix: avoid materializing trace IDs during flow deletion",
       "number": 16440,
@@ -366,6 +374,15 @@
       "language": "Python",
       "stars": 0,
       "updated_at": "2026-12-04T09:15:22Z"
+    },
+    {
+      "name": "translationManage",
+      "full_name": "deosiree/translationManage",
+      "html_url": "https://github.com/deosiree/translationManage",
+      "description": "B端的翻译管理工具，负责流水线管理git中的词条，并对词条做翻译，沉淀术语资产，发包前把关翻译质量",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated_at": "2026-12-11T03:11:40Z"
     }
   ],
   "external_contributions": [
@@ -521,6 +538,17 @@
         "number": 901,
         "html_url": "https://github.com/Soneso/stellar-agent-wallet/pull/901",
         "merged_at": "2026-11-30T12:28:40Z"
+      }
+    },
+    {
+      "full_name": "spider-rs/spider",
+      "html_url": "https://github.com/spider-rs/spider",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "fix(sitemap): stop reading response body after errors",
+        "number": 494,
+        "html_url": "https://github.com/spider-rs/spider/pull/494",
+        "merged_at": "2026-12-11T11:10:26Z"
       }
     },
     {
