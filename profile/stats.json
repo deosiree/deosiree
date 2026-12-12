@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-11 23:13 UTC+8",
+  "updated_at": "2026-12-12 22:52 UTC+8",
   "summary": {
-    "merged_prs": 28
+    "merged_prs": 29
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "fix(heal): preserve spaces in entity filenames",
+      "number": 88,
+      "repository": "SamurAIGPT/llm-wiki-agent",
+      "repository_url": "https://github.com/SamurAIGPT/llm-wiki-agent",
+      "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/pull/88",
+      "merged_at": "2026-12-12T06:59:38Z"
+    },
     {
       "title": "fix(sitemap): stop reading response body after errors",
       "number": 494,
@@ -516,6 +524,17 @@
         "number": 15,
         "html_url": "https://github.com/munendra07-tech/agent-crashtest/pull/15",
         "merged_at": "2026-11-24T22:17:26Z"
+      }
+    },
+    {
+      "full_name": "SamurAIGPT/llm-wiki-agent",
+      "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "fix(heal): preserve spaces in entity filenames",
+        "number": 88,
+        "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/pull/88",
+        "merged_at": "2026-12-12T06:59:38Z"
       }
     },
     {
