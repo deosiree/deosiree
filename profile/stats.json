@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 21:31 UTC+8",
+  "updated_at": "2026-12-14 22:16 UTC+8",
   "summary": {
     "merged_prs": 29
   },
@@ -364,6 +364,15 @@
       "language": "Vue",
       "stars": 1,
       "updated_at": "2026-12-04T09:16:01Z"
+    },
+    {
+      "name": "Flow.Launcher.Plugin.GemBridge",
+      "full_name": "deosiree/Flow.Launcher.Plugin.GemBridge",
+      "html_url": "https://github.com/deosiree/Flow.Launcher.Plugin.GemBridge",
+      "description": "快捷脚本打开GemBridge",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-14T04:57:08Z"
     },
     {
       "name": "my-ai-agents",
