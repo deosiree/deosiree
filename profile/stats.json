@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-14 22:16 UTC+8",
+  "updated_at": "2026-12-16 03:36 UTC+8",
   "summary": {
-    "merged_prs": 29
+    "merged_prs": 30
   },
   "merged_prs_truncated": false,
   "merged_prs": [
+    {
+      "title": "docs: clarify note trust and Knap overwrite behavior",
+      "number": 175,
+      "repository": "obsidianmd/obsidian-skills",
+      "repository_url": "https://github.com/obsidianmd/obsidian-skills",
+      "html_url": "https://github.com/obsidianmd/obsidian-skills/pull/175",
+      "merged_at": "2026-12-14T16:13:29Z"
+    },
     {
       "title": "fix(heal): preserve spaces in entity filenames",
       "number": 88,
@@ -533,6 +541,17 @@
         "number": 15,
         "html_url": "https://github.com/munendra07-tech/agent-crashtest/pull/15",
         "merged_at": "2026-11-24T22:17:26Z"
+      }
+    },
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "html_url": "https://github.com/obsidianmd/obsidian-skills",
+      "merged_pr_count": 1,
+      "latest_pr": {
+        "title": "docs: clarify note trust and Knap overwrite behavior",
+        "number": 175,
+        "html_url": "https://github.com/obsidianmd/obsidian-skills/pull/175",
+        "merged_at": "2026-12-14T16:13:29Z"
       }
     },
     {
