@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:36 UTC+8",
+  "updated_at": "2026-12-31 14:30 UTC+8",
   "summary": {
     "merged_prs": 31
   },
@@ -443,6 +443,15 @@
       "language": "",
       "stars": 0,
       "updated_at": "2026-12-28T06:37:42Z"
+    },
+    {
+      "name": "tinyHarness",
+      "full_name": "deosiree/tinyHarness",
+      "html_url": "https://github.com/deosiree/tinyHarness",
+      "description": "Go + React Cloud Agent Harness & Storage-Compute Separated Sandbox Control Plane with Time-Travel Debugging and Egress Security Gateway",
+      "language": "",
+      "stars": 0,
+      "updated_at": "2026-12-31T00:16:26Z"
     }
   ],
   "external_contributions": [
